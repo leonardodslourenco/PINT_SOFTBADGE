@@ -9,7 +9,7 @@ export default function CopiarBadgePublico({ idConsultor, idCandidatura, classNa
     if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
       return 'http://localhost:3002';
     }
-    return 'https://www.softbadge.pt';
+    return 'https://pint-landingpage.onrender.com';
   };
 
   const handleCopy = async () => {

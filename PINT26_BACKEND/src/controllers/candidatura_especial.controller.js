@@ -794,7 +794,7 @@ controllersCandidaturaEspecial.listConquistasAssinatura = async (req, res) => {
         data_conquista: dataConquista,
         rgpd_partilha_conquista: true,
         partilhar_conquista_especial: true,
-        public_url: `https://www.softbadge.pt/shares/${userId}/${c.id_candidatura_especial}?tipo=especial`
+        public_url: `${process.env.LANDING_PAGE_URL || 'https://pint-landingpage.onrender.com'}/shares/${userId}/${c.id_candidatura_especial}?tipo=especial`
       };
     });
 

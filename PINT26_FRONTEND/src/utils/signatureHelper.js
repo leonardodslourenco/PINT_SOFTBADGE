@@ -72,8 +72,8 @@ export const generateSignatureHtml = ({ nome, cargo, selectedSl, email, telemove
                   : `https://pint26-backend-d54c.onrender.com/uploads/logo_badges/badge-default.png`;
                 
                 const publicBadgeUrl = isEspecial
-                  ? (b.public_url || `https://www.softbadge.pt/shares/${userId}/${b.id_candidatura_especial || String(b.id_candidatura).replace('esp_', '')}?tipo=especial`)
-                  : `https://www.softbadge.pt/shares/${userId}/${b.id_candidatura}`;
+                  ? (b.public_url || `https://pint-landingpage.onrender.com/shares/${userId}/${b.id_candidatura_especial || String(b.id_candidatura).replace('esp_', '')}?tipo=especial`)
+                  : `https://pint-landingpage.onrender.com/shares/${userId}/${b.id_candidatura}`;
                 const badgeNomeAlt = isEspecial ? (b.badge_titulo || b.badge?.titulo || 'Badge Especial') : (b.badge?.titulo || b.badge_nome || 'Badge');
                 return `
                   <td style="padding-right: 12px; text-align: center;">
@@ -134,8 +134,8 @@ export const generateSignatureHtmlWithBase64 = ({ nome, cargo, selectedSl, email
                 const isEspecial = b.tipo === 'especial';
                 const badgeImgUrl = b.base64Image;
                 const publicBadgeUrl = isEspecial
-                  ? (b.public_url || `https://www.softbadge.pt/shares/${userId}/${b.id_candidatura_especial || String(b.id_candidatura).replace('esp_', '')}?tipo=especial`)
-                  : `https://www.softbadge.pt/shares/${userId}/${b.id_candidatura}`;
+                  ? (b.public_url || `https://pint-landingpage.onrender.com/shares/${userId}/${b.id_candidatura_especial || String(b.id_candidatura).replace('esp_', '')}?tipo=especial`)
+                  : `https://pint-landingpage.onrender.com/shares/${userId}/${b.id_candidatura}`;
                 const badgeNomeAlt = isEspecial ? (b.badge_titulo || b.badge?.titulo || 'Badge Especial') : (b.badge?.titulo || b.badge_nome || 'Badge');
                 return `
                   <td style="padding-right: 12px; text-align: center;">

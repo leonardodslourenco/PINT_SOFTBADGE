@@ -77,10 +77,7 @@ export default function Landingpage() {
     if (import.meta.env.VITE_FRONTEND_URL) {
       return import.meta.env.VITE_FRONTEND_URL
     }
-    if (typeof window !== 'undefined' && window.location.hostname.includes('softbadge.pt')) {
-      return 'https://webapp.softbadge.pt'
-    }
-    return 'http://localhost:3001'
+    return 'https://pint-frontend-yft2.onrender.com'
   }
 
   const getBackendURL = () => {

@@ -11,10 +11,7 @@ export const getLandingPageURL = () => {
   if (import.meta.env.VITE_LANDING_PAGE_URL) {
     return import.meta.env.VITE_LANDING_PAGE_URL;
   }
-  if (typeof window !== 'undefined' && window.location.hostname.includes('softbadge.pt')) {
-    return 'https://www.softbadge.pt';
-  }
-  return 'http://localhost:3002';
+  return 'https://pint-landingpage.onrender.com';
 };
 
 export const api = axios.create({

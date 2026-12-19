@@ -56,7 +56,7 @@ export default function ConfigAssinaturaMail() {
 
   // Determinar URL base do microsite em tempo de execução
   const isDev = window.location.hostname === 'localhost';
-  const micrositeBaseUrl = isDev ? 'http://localhost:3002' : 'https://www.softbadge.pt';
+  const micrositeBaseUrl = isDev ? 'http://localhost:3002' : 'https://pint-landingpage.onrender.com';
 
   // Obter a função máxima pelas roles ativas do token
   const getMaximumRoleName = () => {
@@ -198,8 +198,8 @@ export default function ConfigAssinaturaMail() {
           : `https://pint26-backend-d54c.onrender.com/uploads/logo_badges/badge-default.png`;
         
         const publicBadgeUrl = isEspecial
-          ? (b.public_url || `https://www.softbadge.pt/shares/${user.id_utilizador}/${b.id_candidatura_especial || String(b.id_candidatura).replace('esp_', '')}?tipo=especial`)
-          : `https://www.softbadge.pt/shares/${user.id_utilizador}/${b.id_candidatura}`;
+          ? (b.public_url || `https://pint-landingpage.onrender.com/shares/${user.id_utilizador}/${b.id_candidatura_especial || String(b.id_candidatura).replace('esp_', '')}?tipo=especial`)
+          : `https://pint-landingpage.onrender.com/shares/${user.id_utilizador}/${b.id_candidatura}`;
         const badgeNomeAlt = isEspecial ? (b.badge_titulo || b.badge?.titulo || 'Badge Especial') : (b.badge?.titulo || b.badge_nome || 'Badge');
         return `
                     <td style="padding-right: 12px; text-align: center;">
@@ -262,8 +262,8 @@ export default function ConfigAssinaturaMail() {
                   const isEspecial = b.tipo === 'especial';
                   const badgeImgUrl = b.base64Image;
                   const publicBadgeUrl = isEspecial
-                    ? (b.public_url || `https://www.softbadge.pt/shares/${user.id_utilizador}/${b.id_candidatura_especial || String(b.id_candidatura).replace('esp_', '')}?tipo=especial`)
-                    : `https://www.softbadge.pt/shares/${user.id_utilizador}/${b.id_candidatura}`;
+                    ? (b.public_url || `https://pint-landingpage.onrender.com/shares/${user.id_utilizador}/${b.id_candidatura_especial || String(b.id_candidatura).replace('esp_', '')}?tipo=especial`)
+                    : `https://pint-landingpage.onrender.com/shares/${user.id_utilizador}/${b.id_candidatura}`;
                   const badgeNomeAlt = isEspecial ? (b.badge_titulo || b.badge?.titulo || 'Badge Especial') : (b.badge?.titulo || b.badge_nome || 'Badge');
                   return `
                     <td style="padding-right: 12px; text-align: center;">
@@ -654,8 +654,8 @@ export default function ConfigAssinaturaMail() {
                       : '/img/system/badge-default.png';
                     
                     const publicBadgeUrl = isEspecial
-                      ? (b.public_url || `https://www.softbadge.pt/shares/${user.id_utilizador}/${b.id_candidatura_especial || String(b.id_candidatura).replace('esp_', '')}?tipo=especial`)
-                      : `https://www.softbadge.pt/shares/${user.id_utilizador}/${b.id_candidatura}`;
+                      ? (b.public_url || `https://pint-landingpage.onrender.com/shares/${user.id_utilizador}/${b.id_candidatura_especial || String(b.id_candidatura).replace('esp_', '')}?tipo=especial`)
+                      : `https://pint-landingpage.onrender.com/shares/${user.id_utilizador}/${b.id_candidatura}`;
                     const badgeNome = isEspecial ? (b.badge_titulo || b.badge?.titulo || 'Badge Especial') : (b.badge?.titulo || b.badge_nome || 'Badge');
                     return (
                       <a key={b.id_candidatura} href={publicBadgeUrl} target="_blank" rel="noreferrer" style={{ textDecoration: 'none' }}>

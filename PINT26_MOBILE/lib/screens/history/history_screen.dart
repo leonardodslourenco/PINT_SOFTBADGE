@@ -340,7 +340,7 @@ class HistoryScreen extends ConsumerWidget {
                           final String uuidBadge =
                               badge.idCandidatura ?? badge.id;
                           final url = Uri.parse(
-                              'https://softbadge.pt/shares/$uuidConsultor/$uuidBadge');
+                              'https://pint-landingpage.onrender.com/shares/$uuidConsultor/$uuidBadge');
                           await launchUrl(url,
                               mode: LaunchMode.externalApplication);
                         },
@@ -381,7 +381,7 @@ class HistoryScreen extends ConsumerWidget {
                           final String uuidBadge =
                               badge.idCandidatura ?? badge.id;
                           final String linkParaPartilhar =
-                              'https://www.softbadge.pt/shares/$uuidConsultor/$uuidBadge';
+                              'https://pint-landingpage.onrender.com/shares/$uuidConsultor/$uuidBadge';
                           SharePlus.instance.share(
                             ShareParams(
                               text: l10n.shareMessage(

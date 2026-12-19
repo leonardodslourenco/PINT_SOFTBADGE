@@ -21,7 +21,7 @@ const Perfil = require('./models/perfil.model');
 const rawCorsOrigin = process.env.CORS_ORIGIN;
 const allowedOrigins = rawCorsOrigin
     ? rawCorsOrigin.split(',').map(o => o.trim()).filter(Boolean)
-    : ['https://webapp.softbadge.pt', 'http://localhost:3001', 'https://pint26-frontend.onrender.com'];
+    : ['https://pint-frontend-yft2.onrender.com', 'https://pint-landingpage.onrender.com', 'http://localhost:3001', 'https://webapp.softbadge.pt'];
 
 const corsOptions = {
     origin: (origin, callback) => {
@@ -109,9 +109,9 @@ loadRoutes(app);
 
 app.use('/', (req, res) => {
     if (req.secure) {
-        res.send('<h1 style = "text-align: center;">SoftBadge Backend HTTPS</h1><img src="/img/https.svg" alt="HTTP Image" style="display: block; margin-left: auto; margin-right: auto;"><h2 style = "text-align: center;">Por favor, utilize o frontend <a href="https://webapp.softbadge.pt" target="_blank">WebAPP da SOFTBADGE.PT</a> para aceder aos dados</h2>');
+        res.send('<h1 style = "text-align: center;">SoftBadge Backend HTTPS</h1><img src="/img/https.svg" alt="HTTP Image" style="display: block; margin-left: auto; margin-right: auto;"><h2 style = "text-align: center;">Por favor, utilize o frontend <a href="https://pint-frontend-yft2.onrender.com" target="_blank">WebAPP da SOFTBADGE</a> para aceder aos dados</h2>');
     } else {
-        res.send('<h1 style = "text-align: center;">SoftBadge Backend</h1><img src="/img/https.svg" alt="HTTP Image" style="display: block; margin-left: auto; margin-right: auto;"><h2 style = "text-align: center;">Por favor, utilize o frontend <a href="https://webapp.softbadge.pt" target="_blank">WebAPP da SOFTBADGE.PT</a> para aceder aos dados</h2>');
+        res.send('<h1 style = "text-align: center;">SoftBadge Backend</h1><img src="/img/https.svg" alt="HTTP Image" style="display: block; margin-left: auto; margin-right: auto;"><h2 style = "text-align: center;">Por favor, utilize o frontend <a href="https://pint-frontend-yft2.onrender.com" target="_blank">WebAPP da SOFTBADGE</a> para aceder aos dados</h2>');
     }
 });
 

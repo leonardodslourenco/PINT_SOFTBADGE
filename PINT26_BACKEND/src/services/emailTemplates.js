@@ -3,7 +3,7 @@
  * Gera templates elegantes, responsivos e profissionais para as notificações SMTP da SoftBadge.
  */
 
-const LANDING_PAGE_URL = process.env.LANDING_PAGE_URL || 'https://www.softbadge.pt';
+const LANDING_PAGE_URL = process.env.LANDING_PAGE_URL || 'https://pint-landingpage.onrender.com';
 
 /**
  * Constrói o layout HTML base partilhado por todos os e-mails.

@@ -633,7 +633,7 @@ class _EspeciaisTabViewState extends ConsumerState<EspeciaisTabView> {
                       color: const Color(0xFF155DFC),
                       onTap: () async {
                         final String uuidConsultor = ref.read(authProvider).user?.id ?? '';
-                        final fullUrl = 'https://www.softbadge.pt/shares/$uuidConsultor/${item.idCandidaturaEspecial}?tipo=especial';
+                        final fullUrl = 'https://pint-landingpage.onrender.com/shares/$uuidConsultor/${item.idCandidaturaEspecial}?tipo=especial';
                         final url = Uri.parse(fullUrl);
                         await launchUrl(url, mode: LaunchMode.externalApplication);
                       },
@@ -645,7 +645,7 @@ class _EspeciaisTabViewState extends ConsumerState<EspeciaisTabView> {
                       color: const Color(0xFF10B981),
                       onTap: () {
                         final String uuidConsultor = ref.read(authProvider).user?.id ?? '';
-                        final fullUrl = 'https://www.softbadge.pt/shares/$uuidConsultor/${item.idCandidaturaEspecial}?tipo=especial';
+                        final fullUrl = 'https://pint-landingpage.onrender.com/shares/$uuidConsultor/${item.idCandidaturaEspecial}?tipo=especial';
                         SharePlus.instance.share(ShareParams(
                           text: l10n.shareMessage(item.badgeTitulo, fullUrl),
                           subject: l10n.shareSubject(item.badgeTitulo),

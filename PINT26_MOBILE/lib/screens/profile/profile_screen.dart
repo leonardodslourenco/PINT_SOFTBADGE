@@ -116,7 +116,7 @@ class ProfileScreen extends ConsumerWidget {
                       onPressed: () async {
                         final String uuidConsultor = user.id;
                         final url = Uri.parse(
-                            'https://softbadge.pt/user/$uuidConsultor');
+                            'https://pint-landingpage.onrender.com/user/$uuidConsultor');
                         await launchUrl(url,
                             mode: LaunchMode.externalApplication);
                       },
