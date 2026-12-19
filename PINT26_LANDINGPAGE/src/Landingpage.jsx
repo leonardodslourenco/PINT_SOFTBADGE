@@ -87,10 +87,7 @@ export default function Landingpage() {
     if (import.meta.env.VITE_API_BASE_URL) {
       return import.meta.env.VITE_API_BASE_URL
     }
-    if (typeof window !== 'undefined' && window.location.hostname.includes('softbadge.pt')) {
-      return 'https://back.softbadge.pt'
-    }
-    return 'http://localhost:3000'
+    return 'https://pint26-backend-d54c.onrender.com'
   }
 
   const FRONTEND_URL = getFrontendURL()

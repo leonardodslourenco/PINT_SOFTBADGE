@@ -2,10 +2,7 @@ import axios from 'axios';
 import i18next from 'i18next';
 
 export const getFallbackBaseURL = () => {
-  if (typeof window !== 'undefined' && window.location.hostname.includes('softbadge.pt')) {
-    return 'https://back.softbadge.pt';
-  }
-  return 'http://localhost:3000';
+  return 'https://pint26-backend-d54c.onrender.com';
 };
 
 export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || getFallbackBaseURL();

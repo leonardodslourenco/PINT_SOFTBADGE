@@ -1,6 +1,7 @@
 import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:flutter/foundation.dart';
+import '../config/api_config.dart';
 
 class ShareUtil {
   // 1. Apenas gera o texto (assim podemos mostrá-lo no ecrã de preview!)
@@ -30,7 +31,7 @@ class ShareUtil {
     String? publicBadgeUrl,
   }) async {
     // URL público do badge (se disponível via candidatura_badge/:id/share)
-    final shareUrl = publicBadgeUrl ?? 'https://back.softbadge.pt';
+    final shareUrl = publicBadgeUrl ?? ApiConfig.baseUrl;
     
     // LinkedIn Share URL
     // Formato: https://www.linkedin.com/sharing/share-offsite/?url=<URL>
@@ -49,6 +50,6 @@ class ShareUtil {
 
   // 4. Gera URL público de partilha de badge
   static String generatePublicBadgeUrl(String candidaturaId) {
-    return 'https://back.softbadge.pt/candidatura_badge/public/$candidaturaId';
+    return '${ApiConfig.baseUrl}/candidatura_badge/public/$candidaturaId';
   }
 }

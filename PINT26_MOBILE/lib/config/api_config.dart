@@ -3,11 +3,14 @@
 ///   - Emulador Android: 'http://10.0.2.2:3000' (mapeia para localhost do PC)
 ///   - Browser Chrome:   'http://localhost:3000'
 ///   - Dispositivo físico na mesma rede: 'http://<IP_DO_PC>:3000'
-///   - Produção:          https://back.softbadge.pt   Backend
+///   - Produção:          https://pint26-backend-d54c.onrender.com   Backend
 ///                        https://webapp.softbadge.pt/ Frontend
 class ApiConfig {
   // URL base do servidor Backend (Node.js / Express)
-  static const String baseUrl = 'https://back.softbadge.pt';
+  static const String baseUrl = String.fromEnvironment(
+    'API_BASE_URL',
+    defaultValue: 'https://pint26-backend-d54c.onrender.com',
+  );
 
   // Atalho para a porta da API
   static const int port = 3000;

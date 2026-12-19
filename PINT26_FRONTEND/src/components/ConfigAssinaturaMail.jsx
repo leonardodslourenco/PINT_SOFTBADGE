@@ -194,8 +194,8 @@ export default function ConfigAssinaturaMail() {
         const logoFile = b.badge_logo || b.badge?.logo;
         const logoFolder = isEspecial ? 'logo_especial' : 'logo_badges';
         const badgeImgUrl = logoFile 
-          ? `https://back.softbadge.pt/uploads/${logoFolder}/${logoFile}` 
-          : `https://back.softbadge.pt/uploads/logo_badges/badge-default.png`;
+          ? `https://pint26-backend-d54c.onrender.com/uploads/${logoFolder}/${logoFile}` 
+          : `https://pint26-backend-d54c.onrender.com/uploads/logo_badges/badge-default.png`;
         
         const publicBadgeUrl = isEspecial
           ? (b.public_url || `https://www.softbadge.pt/shares/${user.id_utilizador}/${b.id_candidatura_especial || String(b.id_candidatura).replace('esp_', '')}?tipo=especial`)

@@ -68,8 +68,8 @@ export const generateSignatureHtml = ({ nome, cargo, selectedSl, email, telemove
                 const logoFile = b.badge_logo || b.badge?.logo;
                 const logoFolder = isEspecial ? 'logo_especial' : 'logo_badges';
                 const badgeImgUrl = logoFile 
-                  ? `https://back.softbadge.pt/uploads/${logoFolder}/${logoFile}` 
-                  : `https://back.softbadge.pt/uploads/logo_badges/badge-default.png`;
+                  ? `https://pint26-backend-d54c.onrender.com/uploads/${logoFolder}/${logoFile}` 
+                  : `https://pint26-backend-d54c.onrender.com/uploads/logo_badges/badge-default.png`;
                 
                 const publicBadgeUrl = isEspecial
                   ? (b.public_url || `https://www.softbadge.pt/shares/${userId}/${b.id_candidatura_especial || String(b.id_candidatura).replace('esp_', '')}?tipo=especial`)
@@ -196,8 +196,8 @@ export const copyVisualAction = async ({ nome, cargo, selectedSl, email, telemov
         ? `${backendBase}/uploads/${logoFolder}/${logoFile}` 
         : '/img/system/badge-default.png';
       const prodUrl = logoFile
-        ? `https://back.softbadge.pt/uploads/${logoFolder}/${logoFile}`
-        : 'https://back.softbadge.pt/uploads/logo_badges/badge-default.png';
+        ? `https://pint26-backend-d54c.onrender.com/uploads/${logoFolder}/${logoFile}`
+        : 'https://pint26-backend-d54c.onrender.com/uploads/logo_badges/badge-default.png';
         
       let pngBase64 = await convertImageToPngBase64(localUrl);
       if (!pngBase64) {
